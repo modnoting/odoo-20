@@ -1,0 +1,33 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="false" level="WARNING" enabled_by_default="false">
+      <option name="ignoredPackages">
+        <list>
+          <option value="num2words" />
+          <option value="cachetools" />
+          <option value="cerberus" />
+          <option value="pyquerystring" />
+          <option value="parse-accept-language" />
+          <option value="jsondiff" />
+          <option value="pyodbc" />
+          <option value="newrelic" />
+          <option value="numpy" />
+          <option value="unicodecsv" />
+          <option value="openpyxl" />
+          <option value="pandas" />
+          <option value="xlrd" />
+          <option value="xlsxwriter" />
+          <option value="pyqrcode" />
+          <option value="bahttext" />
+          <option value="pypng" />
+          <option value="passlib" />
+          <option value="simplejson" />
+          <option value="beautifulsoup4" />
+          <option value="langdetect" />
+          <option value="pymssql" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
